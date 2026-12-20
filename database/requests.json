@@ -279,9 +279,9 @@
     "proofType": "photo",
     "fileId": "AgACAgUAAxkBAAN0aydRZU10CuhX16YXrRRCpOwLF88AAkMSaxs99jhVsSmwIi0642cBAAMCAAN5AAM9BA",
     "caption": "-",
-    "status": "pending",
+    "status": "rejected",
     "createdAt": "2026-12-20T03:54:13.551Z",
-    "reviewedAt": null,
-    "reviewedBy": null
+    "reviewedAt": "2026-12-20T03:54:36.373Z",
+    "reviewedBy": 8042378125
   }
 ]
