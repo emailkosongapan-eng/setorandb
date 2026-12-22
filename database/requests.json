@@ -283,5 +283,20 @@
     "createdAt": "2026-12-20T03:54:13.551Z",
     "reviewedAt": "2026-12-20T03:54:36.373Z",
     "reviewedBy": 8042378125
+  },
+  {
+    "id": "1797922239231-zpire6",
+    "userId": 8018436478,
+    "username": "apanzxc",
+    "name": "⸸𝚡𝚟𝚊𝚗𝚎𝚜𝚌𝚝 𝒂𝒑𝒂𝒏𝒏",
+    "role": "reseller",
+    "buyerUsername": "si_ganteng7",
+    "proofType": "photo",
+    "fileId": "AgACAgUAAxkBAAOAayodvuG58Hsolh4aBVtJQWmO-kMAAusSaxstKFBVLhC2dE28akwBAAMCAAN5AAM9BA",
+    "caption": "-",
+    "status": "pending",
+    "createdAt": "2026-12-22T06:50:39.231Z",
+    "reviewedAt": null,
+    "reviewedBy": null
   }
 ]
